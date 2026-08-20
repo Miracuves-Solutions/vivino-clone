@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxooze.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/vivino-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/vivino-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/vivino-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/vivino-clone/#features)
 
-**MXOoze** is a production-ready, white-label Vivino clone: a complete alcohol & beverage e-commerce platform with age verification and admin console — delivered with **100% source code ownership** in **6 working days**.
+**mxooze** is a production-ready, white-label Vivino clone: a complete alcohol & beverage e-commerce platform with age verification and admin console — delivered with **100% source code ownership** in **6 working days**.
 
 > 🍷 **See it running before you talk to anyone.** Live buyer app, store dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/vivino-clone#demo). No sales call required.
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/vivino-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/vivino-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom alcohol-delivery platforms run $80k–$300k and 5–10 months. A proven w
 ## 📚 Resources
 
 - 📖 [Vivino Clone — Full Solution Page](https://miracuves.com/vivino-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does an Alcohol E-Commerce App Cost in 2026?](https://miracuves.com/vivino-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Vivino Clone Script in 2026](https://miracuves.com/vivino-clone/blog/) features, pricing & launch guide
-- 🧠 [Regional Alcohol Delivery Compliance](https://miracuves.com/vivino-clone/blog/) state-by-state rule map
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/vivino-clone/facts/) every claim we make, verified
+- 💰 [How Much Does an Alcohol E-Commerce App Cost in 2026?](https://miracuves.com/vivino-clone#features) pricing breakdown & what's included
+- 📝 [Best Vivino Clone Script in 2026](https://miracuves.com/vivino-clone#features) features, pricing & launch guide
+- 🧠 [Regional Alcohol Delivery Compliance](https://miracuves.com/vivino-clone#features) state-by-state rule map
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/vivino-clone#faq) every claim we make, verified
+- 💻 [Vivino Clone — Technical Stack](https://miracuves.com/vivino-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Vivino Clone — How It Works / User Flow](https://miracuves.com/vivino-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom alcohol-delivery platforms run $80k–$300k and 5–10 months. A proven w
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/vivino-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/vivino-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: vivino clone, vivino clone script, alcohol delivery, wine app, spirits e-commerce, white label Drizly, ID verification, Flutter, Node.js*
 
@@ -106,7 +108,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Vivino Clone
-{MX_NAME}         MXOoze
+{MX_NAME}         mxooze
 {CATEGORY}        Alcohol & Beverage E-Commerce Platform
 {DEMO_WEB}        mxooze.mimeld.com
 {PRICE}           $2,899
